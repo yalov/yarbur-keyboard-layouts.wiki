@@ -28,5 +28,3 @@ U+0022 |Quotation Mark                             | **"** |                    
 
 
 # **Раскладки клавиатуры ЯРБУР v1.2 for Windows<br>[Download .zip](https://bitbucket.org/flart/keyboard-layouts/downloads/Yarbur_v1.2.zip) или                                                    [Download .7z](https://bitbucket.org/flart/keyboard-layouts/downloads/Yarbur_v1.2.7z)**
-
-Copyright © 2016 [Alexander Yalov](mailto:alexander.yalov@gmail.com)
