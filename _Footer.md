@@ -1,1 +1,1 @@
-WTF _Footer
+Copyright © 2016 [Alexander Yalov](mailto:alexander.yalov@gmail.com)
